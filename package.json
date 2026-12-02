@@ -1,0 +1,25 @@
+{
+  "name": "contact-form-test",
+  "version": "1.0.0",
+  "description": "Formulario de contato feito com Node.js, Express e Nodemailer",
+  "main": "server.js",
+  "scripts": {
+    "dev": "nodemon --watch public --watch server.js --ext js,html,css",
+    "start": "node server.js",
+    "start:api": "node server-api.js",
+    "test:email": "node email-test.js"
+  },
+  "keywords": [],
+  "author": "Pedro Arangeli",
+  "license": "ISC",
+  "dependencies": {
+    "deep-email-validator": "^0.1.27",
+    "dotenv": "^18.0.10",
+    "express": "^5.3.0",
+    "mailtrap": "^6.2.1",
+    "nodemailer": "^10.6.2"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.14"
+  }
+}

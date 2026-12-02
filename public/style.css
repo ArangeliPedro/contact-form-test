@@ -1,0 +1,53 @@
+/* Estilos globais para todos os elementos para garantir consistência */
+* {
+    margin: 0;                          /* Remove a margem padrão */
+    padding: 0;                         /* Remove o preenchimento padrão */
+    box-sizing: border-box;             /* Inclui o preenchimento e a borda na largura e altura total do elemento */
+    font-family: 'Poppins', sans-serif; /* Define uma família de fontes consistente em todo o app */
+}
+
+/* Estilização para os elementos html e body */
+html, body {
+    background: #c0b7b7;                /* Define a cor de fundo para toda a página */
+}
+
+/* Container para o formulário fornecendo contexto de posicionamento relativo */
+.form-container {
+    position: relative;                 /* Contexto de posicionamento para posicionamento absoluto dentro */
+    left: 20%;                          /* Posiciona o container 20% da esquerda da janela de visualização */
+    width: 60%;                         /* Define a largura do container para 60% da largura da janela de visualização */
+    height: 100vh;                      /* Define a altura para ser 100% da altura da janela de visualização */
+    background-color: white;            /* Define a cor de fundo do container do formulário */
+}
+
+/* Estilização para o próprio formulário de contato */
+.contact-form {
+    position: absolute;                 /* Posiciona o formulário absolutamente dentro de seu container parent */
+    top: 10%;                           /* Posiciona o formulário a 10% do topo de seu container */
+    left: 10%;                          /* Posiciona o formulário a 10% da esquerda de seu container */
+    width: 80%;                         /* A largura do formulário é 80% de seu container */
+    min-height: 600px;                  /* Altura mínima para o formulário */
+}
+
+/* Estilização para os campos de entrada e textarea dentro do formulário */
+input, textarea {
+    width: 100%;                        /* Faz com que os elementos de entrada e textarea ocupem 100% da largura do parent */
+    margin-top: 2rem;                   /* Adiciona margem superior para espaçar os elementos */
+    border: none;                       /* Remove bordas padrão */
+    border-bottom: 1px solid black;     /* Adiciona uma borda inferior para um visual minimalista */
+    padding: 10px; /* Adiciona preenchimento para melhor legibilidade */
+}
+
+/* Estilização para o botão de envio */
+.submit {
+    border: 1px solid black;            /* Adiciona uma borda sólida ao redor do botão de envio */
+    padding: 1rem;                      /* Adiciona preenchimento dentro do botão para melhor clickability */
+    text-align: center;                 /* Centraliza o texto dentro do botão */
+    background-color: white;            /* Define a cor de fundo do botão */
+    cursor: pointer;                    /* Altera o cursor para um ponteiro para indicar que é clicável */
+}
+
+/* Estilização para o botão de envio ao passar o mouse */
+.submit:hover {
+    opacity: 0.6;                       /* Altera a opacidade ao passar o mouse para dar um feedback visual */
+}
